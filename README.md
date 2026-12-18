@@ -1,3 +1,5 @@
+> **This repository has moved into the flotilla monorepo, as `fearnought/` in [flotilla-org/flotilla](https://github.com/flotilla-org/flotilla/tree/main/fearnought).** Open pull requests there; pushes here are refused. Issues stay here for now.
+
 # fearnought
 
 Fearnought was the heavy woollen cloth sailors' coats were made from: the gear that let a crew work in any weather. This repo equips agent harnesses (Claude Code, the Claude Agent SDK, Codex and others) so that any surface can watch and talk to them: Wheelhouse, Flotilla, a script.
